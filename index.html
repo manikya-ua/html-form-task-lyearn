@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Task</title>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>HTML Form Task</h1>
+    <p>Enter your details below to submit the form, these details will be displayed in the table below upon submission.
+    </p>
+    <!-- Form -->
+    <form id="details-form">
+        <section id="name">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="Name" required />
+        </section>
+        <section id="age">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="Age" required />
+        </section>
+        <section id="gender">
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="Gender" value="Male" />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="Gender" value="Female" />
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="Gender" value="Other" />
+            <label for="other">Other</label>
+        </section>
+        <section id="country">
+            <label for="country">Country</label>
+            <select id="country" name="Country" required>
+                <option value="India">India</option>
+                <option value="Usa">USA</option>
+                <option value="Japan">Japan</option>
+                <option value="China">China</option>
+            </select>
+        </section>
+        <section id="technological stack">
+            <select multiple id="technological stack" name="Technological Stack" required>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JS">JS</option>
+                <option value="React">React</option>
+                <option value="React Native">React Native</option>
+            </select>
+        </section>
+        <section id="address">
+            <label for="address">Address</label>
+            <textarea rows="4" id="address" name="Address" required></textarea>
+        </section>
+        <section id="telephone">
+            <label for="telephone">Telephone</label>
+            <input type="tel" id="telephone" name="Telephone" required />
+        </section>
+        <section id="email">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="Email" required />
+        </section>
+        <div>
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+    <hr />
+    <!-- Table -->
+    <table border="1">
+        <caption>User Details</caption>
+        <thead>
+            <tr>
+                <th>Key</th>
+                <th>Value</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="table-row">
+                <td colspan="2">No data added yet</td>
+            </tr>
+        </tbody>
+        <tfoot>
+
+        </tfoot>
+    </table>
+</body>
+
+</html>
