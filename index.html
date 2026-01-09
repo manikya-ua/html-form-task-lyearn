@@ -6,42 +6,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Form Task</title>
     <script src="script.js" defer></script>
+    <link rel="stylesheet" href="./style.css" />
 </head>
 
 <body>
-    <h1>HTML Form Task</h1>
-    <p>Enter your details below to submit the form, these details will be displayed in the table below upon submission.
-    </p>
+    <header>
+        <h1>Personal Info</h1>
+        <p>Update your personal details here</p>
+    </header>
     <!-- Form -->
     <form id="details-form">
-        <section id="name">
+        <section>
             <label for="name">Name</label>
-            <input type="text" id="name" name="Name" required />
+            <input id="name" name="name" type="text" placeholder="Your name" required />
         </section>
-        <section id="age">
-            <label for="age">Age</label>
-            <input type="number" id="age" name="Age" required />
+
+        <section>
+            <label for="email">Email</label>
+            <input name="email" type="email" id="email" placeholder="Your email address" required />
         </section>
-        <section id="gender">
-            <label for="gender">Gender</label>
-            <input type="radio" id="male" name="Gender" value="Male" />
-            <label for="male">Male</label>
-            <input type="radio" id="female" name="Gender" value="Female" />
-            <label for="female">Female</label>
-            <input type="radio" id="other" name="Gender" value="Other" />
-            <label for="other">Other</label>
+
+        <section class="double-input">
+            <div>
+                <label for="age">Age</label>
+                <input id="age" name="age" type="number" placeholder="Your age" required />
+            </div>
+
+            <div>
+                <label for="phone">Telephone</label>
+                <input name="phone" type="tel" id="phone" placeholder="Your phone no." required />
+            </div>
         </section>
+
         <section id="country">
             <label for="country">Country</label>
-            <select id="country" name="Country" required>
+            <select id="country" name="country" required>
+                <option value="" disabled selected>Your country</option>
                 <option value="India">India</option>
-                <option value="Usa">USA</option>
+                <option value="USA">USA</option>
                 <option value="Japan">Japan</option>
                 <option value="China">China</option>
             </select>
         </section>
-        <section id="technological stack">
-            <select multiple id="technological stack" name="Technological Stack" required>
+
+        <section id="gender">
+            <label>Gender</label>
+            <input id="gender-male" name="gender" type="radio" value="Male" required />
+            <label for="gender-male">Male</label>
+            <input id="gender-female" name="gender" type="radio" value="Female" />
+            <label for="gender-female">Female</label>
+            <input id="gender-other" name="gender" type="radio" value="Other" />
+            <label for="gender-other">Other</label>
+        </section>
+
+        <section id="technological stack"">
+            <label for=" tech">Technological Stack</label>
+            <select id="tech" name="tech" multiple required>
                 <option value="HTML">HTML</option>
                 <option value="CSS">CSS</option>
                 <option value="JS">JS</option>
@@ -49,19 +69,13 @@
                 <option value="React Native">React Native</option>
             </select>
         </section>
+
         <section id="address">
             <label for="address">Address</label>
-            <textarea rows="4" id="address" name="Address" required></textarea>
+            <textarea name="address" id="address" rows="4" cols="50" required></textarea>
         </section>
-        <section id="telephone">
-            <label for="telephone">Telephone</label>
-            <input type="tel" id="telephone" name="Telephone" required />
-        </section>
-        <section id="email">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="Email" required />
-        </section>
-        <div>
+
+        <div class="buttons">
             <button type="reset">Reset</button>
             <button type="submit">Submit</button>
         </div>
