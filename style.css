@@ -179,6 +179,7 @@ input[type="radio"] {
 	margin: 0;
 	transition-property: background-color;
 	transition-duration: 100ms;
+	position: relative;
 }
 
 input[type="radio"]:checked {
@@ -199,15 +200,78 @@ label[for^="gender"] {
 }
 
 #gender-male::before {
+	position: absolute;
+	left: 30px;
+	top: 50%;
+	transform: translateY(-50%);
 	content: "Male";
 }
 
+#gender-male::after {
+	position: absolute;
+	left: 5px;
+	top: 50%;
+	transform: translateY(-50%);
+	content: "";
+	width: 16px;
+	height: 16px;
+	border-radius: 9999px;
+	border: 1px solid #d6d6d6;
+}
+
+#gender-male:checked::after {
+	background-color: rgba(125, 125, 255, 0.1);
+	border-color: rgba(125, 125, 255);
+}
+
 #gender-female::before {
+	position: absolute;
+	left: 30px;
+	top: 50%;
+	transform: translateY(-50%);
 	content: "Female";
 }
 
+#gender-female::after {
+	position: absolute;
+	left: 5px;
+	top: 50%;
+	transform: translateY(-50%);
+	content: "";
+	width: 16px;
+	height: 16px;
+	border-radius: 9999px;
+	border: 1px solid #d6d6d6;
+}
+
+#gender-female:checked::after {
+	background-color: rgba(125, 125, 255, 0.1);
+	border-color: rgba(125, 125, 255);
+}
+
 #gender-other::before {
+	position: absolute;
+	left: 30px;
+	top: 50%;
+	transform: translateY(-50%);
 	content: "Other";
+}
+
+#gender-other::after {
+	position: absolute;
+	left: 5px;
+	top: 50%;
+	transform: translateY(-50%);
+	content: "";
+	width: 16px;
+	height: 16px;
+	border-radius: 9999px;
+	border: 1px solid #d6d6d6;
+}
+
+#gender-other:checked::after {
+	background-color: rgba(125, 125, 255, 0.1);
+	border-color: rgba(125, 125, 255);
 }
 
 /* Buttons */
