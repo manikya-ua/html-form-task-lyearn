@@ -7,12 +7,17 @@
     <title>HTML Form Task</title>
     <script src="script.js" defer></script>
     <link rel="stylesheet" href="./style.css" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <header>
         <h1>Personal Info</h1>
-        <p>Update your personal details here</p>
+        <p>Update your personal information here</p>
     </header>
     <!-- Form -->
     <form id="details-form">
@@ -21,21 +26,28 @@
             <input id="name" name="name" type="text" placeholder="Your name" required />
         </section>
 
-        <section>
-            <label for="email">Email</label>
-            <input name="email" type="email" id="email" placeholder="Your email address" required />
-        </section>
-
         <section class="double-input">
             <div>
                 <label for="age">Age</label>
                 <input id="age" name="age" type="number" placeholder="Your age" required />
             </div>
 
-            <div>
-                <label for="phone">Telephone</label>
-                <input name="phone" type="tel" id="phone" placeholder="Your phone no." required />
+            <div class="phone">
+                <label for="phone">Phone number</label>
+                <div class="phone-input">
+                    <span>
+                        <img src="./India.png" alt="Flag of India" />
+                        <span>+91</span>
+                        <img src="./Icon.png" alt="Dropdown Icon" />
+                    </span>
+                    <input name="phone" type="tel" id="phone" placeholder="Your phone number" required />
+                </div>
             </div>
+        </section>
+
+        <section>
+            <label for="email">Email Address</label>
+            <input name="email" type="email" id="email" placeholder="Your email address" required />
         </section>
 
         <section id="country">
@@ -50,7 +62,7 @@
         </section>
 
         <section id="gender">
-            <label>Gender</label>
+            <label>Sex</label>
             <input id="gender-male" name="gender" type="radio" value="Male" required />
             <label for="gender-male">Male</label>
             <input id="gender-female" name="gender" type="radio" value="Female" />
@@ -60,7 +72,7 @@
         </section>
 
         <section id="technological stack"">
-            <label for=" tech">Technological Stack</label>
+            <label for=" tech">Tech Stack</label>
             <select id="tech" name="tech" multiple required>
                 <option value="HTML">HTML</option>
                 <option value="CSS">CSS</option>
@@ -72,12 +84,15 @@
 
         <section id="address">
             <label for="address">Address</label>
-            <textarea name="address" id="address" rows="4" cols="50" required></textarea>
+            <textarea name="address" id="address" rows="4" cols="50" placeholder="Your address" required></textarea>
         </section>
 
         <div class="buttons">
-            <button type="reset">Reset</button>
-            <button type="submit">Submit</button>
+            <button class="left ghost">Reset</button>
+            <div class="right">
+                <button type="reset">Cancel</button>
+                <button type="submit">Submit</button>
+            </div>
         </div>
     </form>
     <hr />
@@ -101,4 +116,3 @@
     </table>
 </body>
 
-</html>
